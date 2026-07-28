@@ -1,8 +1,4 @@
 %% Rectangular vs Hamming Windows in FFT Spectrum Analysis
-% GitHub implementation of the DSP case study.
-%
-% N = 128 is used so that 50 Hz and 100 Hz are not exactly aligned with
-% FFT bins. This makes spectral leakage clearly visible.
 
 clc;
 clear;
