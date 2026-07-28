@@ -1,0 +1,8 @@
+parameter,submitted_report_value,github_demo_value,unit,note
+sampling_frequency,1000,1000,Hz,Sampling rate
+sample_count,100,128,samples,Changed to demonstrate off-bin leakage
+tone_1_frequency,50,50,Hz,First sinusoidal component
+tone_2_frequency,100,100,Hz,Second sinusoidal component
+tone_1_amplitude,1.0,1.0,,
+tone_2_amplitude,0.5,0.5,,
+display_fft_length,100,4096,points,Zero padding for smoother display only
